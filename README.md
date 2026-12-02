@@ -1,8 +1,8 @@
 # Race a BTC trading bot live for 24 hours
 
-![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)
-![rank](https://make.fun/badge/btc-race-24h-20261201-1800/feru-art/btc-race-24h-20261201-1800/rank.svg)
-![reward](https://make.fun/badge/btc-race-24h-20261201-1800/feru-art/btc-race-24h-20261201-1800/reward.svg)
+[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/feru-art/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/feru-art/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 Competition: https://make.fun/bounty/btc-race-24h-20261201-1800
 
